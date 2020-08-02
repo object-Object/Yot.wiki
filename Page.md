@@ -9,6 +9,7 @@
 | basePage | Page |  | The start page of this menu; the root page. |
 | isPrompt | boolean | ✔ | If this is `true`, the menu will wait for a message from the user who opened the page, then pass that message to `onPrompt`. |
 | onPrompt | function | ✔ | Called when a message is received from the user who opened the page. Only use if `isPrompt` is true. |
+|destination|Page|✔|The page to which the menu will go when a prompt response is received. Only use if `isPrompt` is true. |
 
 ***
 
@@ -17,3 +18,7 @@
 | Parameter | Type | Description |
 |-|-|-|
 | message | Message | Message object from the prompt. |
+
+Returns true or false depending if it succeeded.
+
+**Returns:** boolean
