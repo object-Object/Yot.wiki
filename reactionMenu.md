@@ -9,18 +9,15 @@ This page details the properties and functions of the reactionMenu (`rm`) librar
 
 ## Functions
 
-### rm.send(channel, authorId, menu, lang)
+### rm.Choice(choice)
 
 |Parameter|Type|
 |-|-|
-|channel|Channel|
-|authorId|user-id-resolvable|
-|menu|[[Menu]]|
-|lang|lang table|
+|choice|[[Choice]]|
 
-Starts a reaction menu.
+Validates a Choice object and sets the type.
 
-**Returns:** nil
+**Returns:** [[Choice]]
 
 ***
 
@@ -48,12 +45,15 @@ Validates a Page object and sets the type.
 
 ***
 
-### rm.Choice(choice)
+### rm.send(channel, authorId, menu, lang)
 
 |Parameter|Type|
 |-|-|
-|choice|[[Choice]]|
+|channel|Channel|
+|authorId|user-id-resolvable|
+|menu|[[Menu]]|
+|lang|lang table|
 
-Validates a Choice object and sets the type.
+Starts a reaction menu.
 
-**Returns:** [[Choice]]
+**Returns:** nil
