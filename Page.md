@@ -6,4 +6,17 @@
 | description | string | ✔ | A text description to go above the choices. |
 | choices | table | ✔ | Table of up to 9 [[Choice]] objects. |
 | isPrompt | boolean | ✔ | If this is `true`, the menu will wait for a message from the user who opened the page, then pass that message to `onPrompt`. |
-| onPrompt | function | ✔ | Called when a message is received from the user who opened the page. Must be used if `isPrompt` is true. Takes arguments `self` and the response message. Returns a page to go to.|
+
+## Methods
+
+### onPrompt(menu, lang, message)
+
+| Parameter | Type |
+|-|-|
+| menu | [[Menu]] |
+| lang | lang table |
+| message | Message |
+
+Called when a message is received from the user who opened the page. Must be provided if `isPrompt` is true.
+
+**Returns:** [[Page]]
