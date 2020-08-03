@@ -1,3 +1,5 @@
+This page details how to properly create a Page object using `rm.Page()`.
+
 ## Properties
 
 | Property | Type | Optional | Description |
