@@ -4,4 +4,12 @@ This wiki will mainly be used for documenting parts of the bot's code. For help 
 
 ## Table of Contents
 
-* [[Reaction Menu pages]]
+### Reaction Menu
+
+* [[Choice]]
+
+* [[Menu]]
+
+* [[Page]]
+
+* [[Reaction Order]]
