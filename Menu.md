@@ -3,4 +3,4 @@
 | Parameter | Type   | Optional | Description                                                                                                                                       |
 |-----------|--------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | startPage | [[Page]]   |          | The page that should be shown first, when the menu is first sent. `startPage.parent` and `startPage.basePage` should both refer to `startPage`.        |
-| timeout   | number | ✔        | The amount of time in seconds that must pass after an interaction before the menu will remove its reactions and stop responding. Defaults to 120. |
+| timeout   | number | ✔        | The amount of time (in milliseconds) that must pass after an interaction before the menu will remove its reactions and stop responding. Defaults to 120000. |
