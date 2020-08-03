@@ -40,7 +40,6 @@ local menu = {
 	}
 }
 
-client:on("messageCreate", function(message)
-    reactionMenu.send(message.channel, message.author.id, menu, lang)
-end)
+-- this line would be inside a messageCreate event
+reactionMenu.send(message.channel, message.author.id, menu, lang)
 ```
