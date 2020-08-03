@@ -8,12 +8,12 @@
 
 ## Methods
 
-### onChoose(lang, menu)
+### onChoose(menu, lang)
 
 | Property | Type |
 |-|-|
-| lang | lang table |
 | menu | [[Menu]] |
+| lang | lang table |
 
 A function to be executed if this choice is selected. Either this or `destination` must be supplied, but not both.
 
