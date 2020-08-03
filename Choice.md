@@ -8,10 +8,11 @@
 
 ## Methods
 
-### onChoose(menu, lang)
+### onChoose(self, menu, lang)
 
 | Property | Type |
 |-|-|
+| self | [[Choice]] |
 | menu | [[Menu]] |
 | lang | lang table |
 
