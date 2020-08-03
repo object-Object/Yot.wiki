@@ -7,4 +7,4 @@
 | destination | [[Page]]     | ✔         | The page to which the menu will go if this choice is selected.                   |
 | onChoose    | function | ✔        | A function to be executed if this choice is selected. Takes argument `self`. Returns a page to go to.|
 
-Exactly one of `destination` or `onChoose` must be used.
+Exactly one of `destination` or `onChoose` must be supplied.
