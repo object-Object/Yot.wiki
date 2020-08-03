@@ -5,7 +5,7 @@
 | title | string |  | Title of the page's embed. |
 | description | string | ✔ | A text description to go above the choices. |
 | choices | table | ✔ | Table of up to 9 [[Choice]] objects. |
-| isPrompt | boolean | ✔ | If this is `true`, the menu will wait for a message from the user who opened the page, then pass that message to `onPrompt`. |
+| isPrompt | boolean | ✔ | If this is `true`, the menu will wait for a message from the user who opened the page, then pass that message to `onPrompt`. The back button will go to the page before a prompt, not the prompt. |
 
 ## Methods
 
