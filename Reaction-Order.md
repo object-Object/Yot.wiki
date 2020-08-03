@@ -1,5 +1,6 @@
 Reactions should always go in this order:
 
 1. 🛑 Exit
-2. ↩ Back
-3. 1️-9 Choice names
+2. 🏠 Start Page
+3. ↩ Back
+4. 1️-9 Choice names
