@@ -1,4 +1,6 @@
 ```lua
+local reactionMenu = require("reactionMenu")
+
 local value = "false"
 
 local menu = {
@@ -38,4 +40,7 @@ local menu = {
 	}
 }
 
-reactionMenu.send(message.channel, message.author.id, menu, lang)```
+client:on("messageCreate", function(message)
+    reactionMenu.send(message.channel, message.author.id, menu, lang)
+end)
+```
