@@ -9,7 +9,7 @@
 
 ### value(self, menu, lang)
 
-| Property | Type |
+| Parameter | Type |
 |-|-|
 | self | [[Choice]] |
 | menu | [[Menu]] |
@@ -21,7 +21,7 @@ A function to get the value of the choice. If this function is supplied, the ret
 
 ### onChoose(self, menu, lang)
 
-| Property | Type |
+| Parameter | Type |
 |-|-|
 | self | [[Choice]] |
 | menu | [[Menu]] |
