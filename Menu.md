@@ -1,3 +1,5 @@
+This page details how to properly create a Menu object using `rm.Menu()`.
+
 ## Properties
 
 | Property | Type   | Optional | Description                                                                                                                                       |
