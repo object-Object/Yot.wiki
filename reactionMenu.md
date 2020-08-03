@@ -45,12 +45,12 @@ Validates a Page object and sets the type.
 
 ***
 
-### rm.send(channel, authorId, menu, lang)
+### rm.send(channel, author, menu, lang)
 
 |Parameter|Type|
 |-|-|
 |channel|Channel|
-|authorId|user-id-resolvable|
+|author|User|
 |menu|[[Menu]]|
 |lang|lang table|
 
