@@ -1,3 +1,5 @@
+This page details how to properly create a Choice object using `rm.Choice()`.
+
 ## Properties
 
 | Property    | Type     | Optional | Description                                                                      |
