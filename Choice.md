@@ -7,11 +7,12 @@
 
 ## Methods
 
-### value(self, lang)
+### value(self, menu, lang)
 
 | Property | Type |
 |-|-|
 | self | [[Choice]] |
+| menu | [[Menu]] |
 | lang | lang table |
 
 A function to get the value of the choice. If this function is supplied, the returned string will be put in brackets after the name.
