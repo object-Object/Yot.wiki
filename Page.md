@@ -13,6 +13,7 @@
 
 | Parameter | Type |
 |-|-|
+| self | [[Page]] |
 | menu | [[Menu]] |
 | lang | lang table |
 | message | Message |
