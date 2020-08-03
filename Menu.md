@@ -1,6 +1,7 @@
 ## Properties
 
-| Parameter | Type   | Optional | Description                                                                                                                                       |
+| Property | Type   | Optional | Description                                                                                                                                       |
 |-----------|--------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | startPage | [[Page]]   |          | The page that should be shown first, when the menu is first sent. `startPage.parent` and `startPage.basePage` should both refer to `startPage`.        |
 | timeout   | number | ✔        | The amount of time (in milliseconds) that must pass after an interaction before the menu will remove its reactions, go to the timeout page, and stop responding. Defaults to 120000. |
+| data | table | ✔ | A table containing whatever data you want to pass to the menu's methods. |
