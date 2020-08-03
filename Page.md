@@ -1,6 +1,6 @@
 ## Properties
 
-| Parameter | Type | Optional | Description |
+| Property | Type | Optional | Description |
 |-|-|-|-|
 | title | string |  | Title of the page's embed. |
 | description | string | ✔ | A text description to go above the choices. |
