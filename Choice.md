@@ -3,6 +3,6 @@
 | Property    | Type     | Optional | Description                                                                      |
 |-------------|----------|----------|----------------------------------------------------------------------------------|
 | name        | string   |          | The name of the choice. Will be displayed in the page.                           |
-|value|string|✔|The value of the choice. If supplied, will be put in brackets.|
+|value|string|✔|The value of the choice. If supplied, will be put in brackets after the name.|
 | destination | [[Page]]     |          | The page to which the menu will go if this choice is selected.                   |
 | onChoose    | function | ✔        | A function to be executed if this choice is selected. Gets no argument. Returns success (true/false).|
