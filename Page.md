@@ -18,6 +18,6 @@
 | lang | lang table |
 | message | Message |
 
-Called when a message is received from the user who opened the page. Must be provided if `isPrompt` is true.
+Called when a message is received from the user who opened the page. Must be provided if `isPrompt` is true. Returns the next page to go to, or `true` to go back to the previous page.
 
 **Returns:** [[Page]]
