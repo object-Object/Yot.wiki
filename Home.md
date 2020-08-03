@@ -7,9 +7,6 @@ This wiki will mainly be used for documenting parts of the bot's code. For help 
 ### Reaction Menu
 
 * [[Choice]]
-
 * [[Menu]]
-
 * [[Page]]
-
 * [[Reaction Order]]
