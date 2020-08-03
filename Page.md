@@ -9,7 +9,7 @@
 
 ## Methods
 
-### onPrompt(menu, lang, message)
+### onPrompt(self, menu, lang, message)
 
 | Parameter | Type |
 |-|-|
