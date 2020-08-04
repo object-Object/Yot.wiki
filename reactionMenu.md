@@ -4,6 +4,7 @@ This page details the properties and functions of the reactionMenu (`rm`) librar
 
 |Property|Type|Description|
 |-|-|-|
+|choiceReactions|table|Lookup table of all the emoji used for choices, with the emoji as keys and the choice numbers as values.|
 |reactions|table|Table of all the emoji used as reactions in menus, with words (eg. `"exit"`) as keys.|
 |validReactions|table|Lookup table of all the emoji used as reactions in menus, with the emoji as keys and `true` as values.|
 
@@ -39,7 +40,7 @@ Validates a Menu object, sets the default timeout if necessary, creates `storage
 |-|-|
 |page|[[Page]]|
 
-Validates a Page object and sets the type.
+Validates a Page object, sets the default color if necessary, and sets the type.
 
 **Returns:** [[Page]]
 
