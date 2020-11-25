@@ -24,7 +24,7 @@ A function to be executed if this choice is selected. Either this or `destinatio
 
 ***
 
-### value(self, menu, lang)
+### getValue(self, menu, lang)
 
 | Parameter | Type |
 |-|-|
